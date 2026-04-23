@@ -1,0 +1,52 @@
+{
+  "name": "@blogburst/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for BlogBurst — an autonomous social media operator that replaces a freelance social media manager. Writes, posts, replies, and engages on Twitter, Bluesky, Telegram, and Discord.",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "blogburst-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "social-media",
+    "marketing",
+    "automation",
+    "twitter",
+    "bluesky",
+    "ai-agent",
+    "claude",
+    "blogburst"
+  ],
+  "author": "BlogBurst <support@blogburst.ai>",
+  "license": "MIT",
+  "homepage": "https://blogburst.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shensi8312/blogburst-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/shensi8312/blogburst-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
